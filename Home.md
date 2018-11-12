@@ -4,11 +4,11 @@ Tutlane.com is a best resource for online education and it will provide a tutori
 
 Following are the tutorials which covered from basic to advanced topics.
 
-<a href="https://www.tutlane.com/tutorial/csharp">C# Tutorial</a>
-<a href="https://www.tutlane.com/tutorial/angularjs">AngularJS Tutorial</a>
-<a href="https://www.tutlane.com/tutorial/android">Android Tutorial</a>
-<a href="https://www.tutlane.com/tutorial/swift">Swift Tutorial</a>
-<a href="https://www.tutlane.com/tutorial/ios">iOS Tutorial</a>
-<a href="https://www.tutlane.com/tutorial/sql-server">SQL Tutorial</a>
-<a href="https://www.tutlane.com/tutorial/sqlite">SQLite Tutorial</a>
+<a href="https://www.tutlane.com/tutorial/csharp">C# Tutorial</a><br/>
+<a href="https://www.tutlane.com/tutorial/angularjs">AngularJS Tutorial</a><br/>
+<a href="https://www.tutlane.com/tutorial/android">Android Tutorial</a><br/>
+<a href="https://www.tutlane.com/tutorial/swift">Swift Tutorial</a><br/>
+<a href="https://www.tutlane.com/tutorial/ios">iOS Tutorial</a><br/>
+<a href="https://www.tutlane.com/tutorial/sql-server">SQL Tutorial</a><br/>
+<a href="https://www.tutlane.com/tutorial/sqlite">SQLite Tutorial</a><br/>
 <a href="https://www.tutlane.com/tutorial/linq">LINQ Tutorial</a>
